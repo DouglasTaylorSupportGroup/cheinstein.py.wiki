@@ -1,5 +1,3 @@
-## Installation
-
 Run this command to install cheinstein.py:
 ```shell
 pip install cheinsteinpy
