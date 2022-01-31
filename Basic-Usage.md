@@ -18,7 +18,7 @@ Parameters - `url` : str, `cookie` : str, `userAgent` : str
 
 Returns - `question` : str
 
-> **Note**: Each image that is in the question will return the link of the image in placement of the actual image in the text from Chegg.
+> **Note**: Each image that is in the question will return the link of the image in placement of the actual image in the text from Chegg. Also, bolds are formatted with ** due to this library being mainly made for [EinsteinBot](https://github.com/DouglasTaylorSupportGroup/EinsteinBot), our Discord bot.
 
 ### Return Examples
 
