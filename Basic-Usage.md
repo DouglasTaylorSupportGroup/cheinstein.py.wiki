@@ -16,10 +16,14 @@ Returns - `isChapter` : Boolean
 
 Parameters - `url` : str, `cookie` : str, `userAgent` : str
 
-Returns - `question` : str (if non-chapter type) or array (if chapter type)
+Returns - `question` : str
+
+> **Note**: Each image that is in the question will return the link of the image in placement of the actual image in the text from Chegg.
 
 ## answer
 
 Parameters - `url` : str, `cookie` : str, `userAgent` : str
 
-Returns - `answer` : str (if non-chapter type) or array (if chapter type)
+Returns - `answer` : str (if non-chapter type) or array (if chapter type, each step is one value in the array)
+
+> **Note**: Each image that is in the solution will return the link of the image in placement of the actual image in the text from Chegg.
